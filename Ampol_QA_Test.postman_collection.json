@@ -67,7 +67,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "{{base_url}}/current.json?key={{api_key}}&q=Paris&aqi=no&pollen=yes&lang=si",
+          "raw": "{{base_url}}/current.json?key={{api_key}}&q=Sydney&aqi=no&pollen=yes&lang=si",
           "host": [
             "{{base_url}}"
           ],
@@ -81,7 +81,7 @@
             },
             {
               "key": "q",
-              "value": "Paris"
+              "value": "Sydney"
             },
             {
               "key": "aqi",
